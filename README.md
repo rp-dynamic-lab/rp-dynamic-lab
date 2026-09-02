@@ -1,4 +1,4 @@
 R P Dynamic Lab
 
-Experiments in ambiguity engineering.
-Giving moving things a shape.
+experiments in ambiguity engineering.
+giving moving things a shape.
